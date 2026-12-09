@@ -70,32 +70,32 @@ React/Next.js front ends · Node.js/Python/Go services · AWS, Docker & Kubernet
 
 ### Selected projects
 
-Frontend prototypes shipped ahead of their target production architecture — each repo's README spells out the prototype stack vs. the target one.
+Next.js (App Router) + TypeScript apps, statically exported and deployed to GitHub Pages via GitHub Actions — each repo's README spells out the prototype stack vs. its target production architecture.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
 **[Relvora Hub](https://github.com/IamMuzammil02/relvora-hub)**
-<br>Business relationship management SaaS — partner workspace, agreement editing, contract-lifecycle Kanban board.
+<br>Business relationship management SaaS — partner workspace, agreement editing, drag-and-drop contract-lifecycle board, reports.
 <br>[Live demo](https://iammuzammil02.github.io/relvora-hub/)
-<br>Target: React · Next.js · PostgreSQL · RBAC · SSO
+<br>Target: + PostgreSQL · RBAC · SSO
 
 </td>
 <td width="33%" valign="top">
 
 **[DeployVanta](https://github.com/IamMuzammil02/deployvanta)**
-<br>Enterprise delivery platform — release control center with simulated CI/CD gates, failure injection, live execution logs.
+<br>Enterprise delivery platform — release control center with simulated CI/CD gates, failure injection, live execution logs, run history.
 <br>[Live demo](https://iammuzammil02.github.io/deployvanta/)
-<br>Target: React · Node.js · Webhooks · OAuth 2.0
+<br>Target: + Webhooks · OAuth 2.0 · RBAC
 
 </td>
 <td width="33%" valign="top">
 
 **[AutoLeadGrid](https://github.com/IamMuzammil02/autoleadgrid)**
-<br>Automotive lead generation — filterable inventory, test-drive booking wizard, dealer lead desk.
+<br>Automotive lead generation — filterable inventory, validated test-drive booking wizard, dealer lead desk.
 <br>[Live demo](https://iammuzammil02.github.io/autoleadgrid/)
-<br>Target: React · Node.js · Form Validation
+<br>Target: + Form Validation at scale
 
 </td>
 </tr>
