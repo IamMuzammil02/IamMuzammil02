@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0E14,100:12161F&height=170&section=header&text=Muzammil%20Hussain&fontSize=38&fontColor=5EEAD4&fontAlignY=38&desc=Senior%20Full-Stack%20%26%20Cloud%20Engineer&descAlignY=58&descSize=16&descColor=93A0B0" width="100%" alt="Muzammil Hussain" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0E14,100:12161F&height=170&section=header&text=Muzammil%20Hussain&fontSize=38&fontColor=5EEAD4&fontAlignY=38&desc=Senior%20Full-Stack%20and%20Cloud%20Engineer&descAlignY=58&descSize=16&descColor=93A0B0" width="100%" alt="Muzammil Hussain" />
 
 **7+ years** building enterprise SaaS platforms, secure APIs, and scalable backend services.
 React/Next.js front ends · Node.js/Python/Go services · AWS, Docker & Kubernetes delivery.
