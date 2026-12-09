@@ -104,12 +104,3 @@ Frontend prototypes shipped ahead of their target production architecture — ea
 ### Education
 
 Bachelor of Science in Computer Science — National University of Sciences and Technology (NUST)
-
----
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=IamMuzammil02&show_icons=true&hide_border=true&bg_color=0B0E14&title_color=5EEAD4&icon_color=FFB454&text_color=93A0B0&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IamMuzammil02&layout=compact&hide_border=true&bg_color=0B0E14&title_color=5EEAD4&text_color=93A0B0)
-
-</div>
